@@ -54,7 +54,7 @@ function AppShell({ fontsReady }: { fontsReady: boolean }) {
 
   // Applique aussi le thème choisi aux éléments natifs (clavier, alertes, feuilles iOS).
   useEffect(() => {
-    Appearance.setColorScheme(themePreference === 'system' ? null : themePreference);
+    Appearance.setColorScheme(themePreference === 'system' ? 'auto' : themePreference);
   }, [themePreference]);
 
   useEffect(() => {

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import {
   KeyboardAvoidingView,
   Modal,
@@ -29,9 +29,15 @@ export function RenameModal({ conversation, onClose, onSubmit }: RenameModalProp
   const { t } = useI18n();
   const [value, setValue] = useState('');
 
-  useEffect(() => {
+  // Réinitialise le champ sur le titre courant à chaque ouverture (y compris une
+  // réouverture de la même conversation), en ajustant l'état pendant le rendu
+  // plutôt que dans un effet. https://react.dev/learn/you-might-not-need-an-effect
+  const [lastId, setLastId] = useState<string | null>(null);
+  const currentId = conversation?.id ?? null;
+  if (currentId !== lastId) {
+    setLastId(currentId);
     if (conversation) setValue(conversation.title);
-  }, [conversation]);
+  }
 
   const canSave = value.trim().length > 0;
   const save = () => {
