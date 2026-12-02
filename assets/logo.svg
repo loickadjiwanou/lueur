@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D2694A"/>
+      <stop offset="1" stop-color="#E8A87C"/>
+    </linearGradient>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24221E"/>
+      <stop offset="1" stop-color="#0F0E0C"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CF6646"/>
+      <stop offset="1" stop-color="#D97757"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.25" cy="0.18" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#7A3418" flood-opacity="0.28"/>
+    </filter>
+    <mask id="cut">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <path d="M 500 320 C 511.625 423.5 546.5 458.375 650 470 C 546.5 481.625 511.625 516.5 500 620 C 488.375 516.5 453.5 481.625 350 470 C 453.5 458.375 488.375 423.5 500 320 Z M 668 288 C 672.03 323.88 684.12 335.97 720 340 C 684.12 344.03 672.03 356.12 668 392 C 663.97 356.12 651.88 344.03 616 340 C 651.88 335.97 663.97 323.88 668 288 Z" fill="#000"/>
+    </mask>
+  </defs>
+    <rect x="112" y="112" width="800" height="800" rx="196" fill="url(#bg)"/>
+    <rect x="112" y="112" width="800" height="800" rx="196" fill="url(#glow)"/>
+    <g transform="translate(163.83999999999997 171.83999999999997) scale(0.68)">
+  <g filter="url(#shadow)"><path d="M 412 232 L 612 232 C 722 232 812 322 812 432 L 812 502 C 812 612 722 702 612 702 L 452 702 C 410 752 330 800 238 808 C 280 768 304 724 310 680 C 250 646 212 580 212 502 L 212 432 C 212 322 302 232 412 232 Z" fill="#FFF8F2"/></g>
+  <path d="M 500 320 C 511.625 423.5 546.5 458.375 650 470 C 546.5 481.625 511.625 516.5 500 620 C 488.375 516.5 453.5 481.625 350 470 C 453.5 458.375 488.375 423.5 500 320 Z M 668 288 C 672.03 323.88 684.12 335.97 720 340 C 684.12 344.03 672.03 356.12 668 392 C 663.97 356.12 651.88 344.03 616 340 C 651.88 335.97 663.97 323.88 668 288 Z" fill="url(#spark)"/></g></svg>
